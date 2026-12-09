@@ -18,8 +18,7 @@ function Contact() {
   return (
     <Page index="06" title="Contact">
       <p className="max-w-2xl font-display text-3xl leading-snug sm:text-4xl">
-        Open to opportunities in technical program management, engineering management, AI research
-        and technology leadership.
+        Open to exploring potential opportunities and new challenges.
       </p>
       <a
         href={`mailto:${profile.email}`}
